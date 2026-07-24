@@ -368,6 +368,37 @@
             width: fit-content;
         }
 
+        .video-audio {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 0.75rem;
+        }
+        .video-audio audio {
+            flex: 1;
+            height: 36px;
+            min-width: 0;
+        }
+        .audio-download {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--forest);
+            color: var(--warm-white);
+            padding: 0.4rem 0.85rem;
+            border-radius: 1.25rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+        .audio-download:hover {
+            background: var(--forest-light);
+            transform: translateY(-1px);
+        }
+
         /* Video Lightbox */
         .video-lightbox {
             display: none;
@@ -664,6 +695,10 @@
                     <span class="video-tag">Opening Message</span>
                     <h3>The Moravians</h3>
                     <p>The opening message of the Ur-BAM Summit exploring the legacy of the Moravian movement and its relevance to urban mission today.</p>
+                    <div class="video-audio">
+                        <audio controls preload="none"><source src="audio/moravians.mp3" type="audio/mpeg"></audio>
+                        <a href="audio/moravians.mp3" download class="audio-download"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>MP3</a>
+                    </div>
                 </div>
             </div>
 
@@ -679,6 +714,10 @@
                     <span class="video-tag">Urban Business</span>
                     <h3>Urban Business Discussion</h3>
                     <p>Talks and discussion on starting and running businesses in urban communities as a means of mission and neighborhood renewal.</p>
+                    <div class="video-audio">
+                        <audio controls preload="none"><source src="audio/urban-business.mp3" type="audio/mpeg"></audio>
+                        <a href="audio/urban-business.mp3" download class="audio-download"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>MP3</a>
+                    </div>
                 </div>
             </div>
 
@@ -694,6 +733,10 @@
                     <span class="video-tag">Urban Life</span>
                     <h3>Urban Life Discussion</h3>
                     <p>Speakers share about the realities and blessings of daily life in urban neighborhoods and how families can thrive in the city.</p>
+                    <div class="video-audio">
+                        <audio controls preload="none"><source src="audio/urban-life.mp3" type="audio/mpeg"></audio>
+                        <a href="audio/urban-life.mp3" download class="audio-download"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>MP3</a>
+                    </div>
                 </div>
             </div>
 
@@ -709,6 +752,10 @@
                     <span class="video-tag">Urban Farming</span>
                     <h3>Urban Farming Discussion</h3>
                     <p>A look at community gardens, urban agriculture, and how growing food in the city connects neighbors and builds community.</p>
+                    <div class="video-audio">
+                        <audio controls preload="none"><source src="audio/urban-farming.mp3" type="audio/mpeg"></audio>
+                        <a href="audio/urban-farming.mp3" download class="audio-download"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>MP3</a>
+                    </div>
                 </div>
             </div>
 
@@ -724,6 +771,10 @@
                     <span class="video-tag">Closing Message</span>
                     <h3>Where Do We Go From Here</h3>
                     <p>The closing message of the summit, encouraging attendees to press on in faith and mission in their communities.</p>
+                    <div class="video-audio">
+                        <audio controls preload="none"><source src="audio/closing.mp3" type="audio/mpeg"></audio>
+                        <a href="audio/closing.mp3" download class="audio-download"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>MP3</a>
+                    </div>
                 </div>
             </div>
         </div>
