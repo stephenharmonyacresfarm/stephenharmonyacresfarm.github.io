@@ -21,15 +21,8 @@
             --gold: #C97B62;
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
 
         body {
             font-family: 'Source Sans 3', sans-serif;
@@ -45,14 +38,10 @@
             line-height: 1.2;
         }
 
-        /* Grain overlay */
         body::before {
             content: '';
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
+            top: 0; left: 0; width: 100%; height: 100%;
             pointer-events: none;
             opacity: 0.03;
             z-index: 1000;
@@ -62,35 +51,18 @@
         /* Header */
         header {
             position: relative;
-            top: 0;
-            left: 0;
-            right: 0;
             z-index: 100;
             padding: 2rem 10rem;
             display: flex;
             justify-content: space-between;
             align-items: center;
             background: var(--cream);
-            transition: all 0.3s ease;
         }
 
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
+        .logo { display: flex; align-items: center; gap: 0.5rem; }
+        .logo img { height: 150px; width: auto; }
 
-        .logo img {
-            height: 150px;
-            width: auto;
-        }
-
-        nav {
-            display: flex;
-            gap: 2.5rem;
-            align-items: center;
-        }
-
+        nav { display: flex; gap: 2.5rem; align-items: center; }
         nav a {
             text-decoration: none;
             color: var(--charcoal);
@@ -99,25 +71,16 @@
             position: relative;
             transition: color 0.2s;
         }
-
         nav a::after {
             content: '';
             position: absolute;
-            bottom: -4px;
-            left: 0;
-            width: 0;
-            height: 2px;
+            bottom: -4px; left: 0;
+            width: 0; height: 2px;
             background: var(--terracotta);
             transition: width 0.3s ease;
         }
-
-        nav a:hover::after {
-            width: 100%;
-        }
-
-        nav a:hover {
-            color: var(--terracotta);
-        }
+        nav a:hover::after { width: 100%; }
+        nav a:hover { color: var(--terracotta); }
 
         .nav-cta {
             background: var(--forest);
@@ -126,53 +89,35 @@
             border-radius: 2rem;
             transition: all 0.3s ease !important;
         }
-
-        .nav-cta::after {
-            display: none !important;
-        }
-
+        .nav-cta::after { display: none !important; }
         .nav-cta:hover {
             background: var(--forest-light);
             transform: translateY(-2px);
             box-shadow: 0 4px 12px rgba(45, 74, 62, 0.3);
         }
 
-        /* Mobile Menu Button */
         .mobile-menu-btn {
             display: none;
             flex-direction: column;
             justify-content: space-between;
-            width: 40px;
-            height: 30px;
+            width: 40px; height: 30px;
             background: transparent;
             border: none;
             cursor: pointer;
             padding: 0;
             z-index: 101;
         }
-
         .mobile-menu-btn span {
-            display: block;
-            width: 100%;
-            height: 4px;
+            display: block; width: 100%; height: 4px;
             background: var(--charcoal);
             border-radius: 2px;
             transition: all 0.3s ease;
         }
+        .mobile-menu-btn.active span:nth-child(1) { transform: rotate(45deg) translate(7px, 7px); }
+        .mobile-menu-btn.active span:nth-child(2) { opacity: 0; }
+        .mobile-menu-btn.active span:nth-child(3) { transform: rotate(-45deg) translate(9px, -9px); }
 
-        .mobile-menu-btn.active span:nth-child(1) {
-            transform: rotate(45deg) translate(7px, 7px);
-        }
-
-        .mobile-menu-btn.active span:nth-child(2) {
-            opacity: 0;
-        }
-
-        .mobile-menu-btn.active span:nth-child(3) {
-            transform: rotate(-45deg) translate(9px, -9px);
-        }
-
-        /* Page Hero */
+        /* Hero */
         .page-hero {
             background: var(--terracotta);
             padding: 5rem 3rem;
@@ -180,18 +125,14 @@
             position: relative;
             overflow: hidden;
         }
-
         .page-hero::before {
             content: '';
             position: absolute;
-            top: -50%;
-            right: -20%;
-            width: 60%;
-            height: 200%;
+            top: -50%; right: -20%;
+            width: 60%; height: 200%;
             background: rgba(255,255,255,0.05);
             border-radius: 50%;
         }
-
         .page-hero .summit-badge {
             background: rgba(255,255,255,0.2);
             color: var(--warm-white);
@@ -204,33 +145,8 @@
             text-transform: uppercase;
             letter-spacing: 0.15em;
         }
-
-        .page-hero h1 {
-            font-size: 3rem;
-            color: var(--warm-white);
-            margin-bottom: 0.5rem;
-            position: relative;
-            z-index: 1;
-        }
-
-        .page-hero .subtitle {
-            font-size: 1.5rem;
-            color: var(--warm-white);
-            opacity: 0.9;
-            font-weight: 600;
-            margin-bottom: 0.25rem;
-            position: relative;
-            z-index: 1;
-        }
-
-        .page-hero .location {
-            font-size: 1.1rem;
-            color: var(--warm-white);
-            opacity: 0.8;
-            position: relative;
-            z-index: 1;
-        }
-
+        .page-hero h1 { font-size: 3rem; color: var(--warm-white); margin-bottom: 0.5rem; position: relative; z-index: 1; }
+        .page-hero .subtitle { font-size: 1.5rem; color: var(--warm-white); opacity: 0.9; font-weight: 600; position: relative; z-index: 1; }
         .page-hero .hero-description {
             font-size: 1.15rem;
             color: var(--warm-white);
@@ -242,153 +158,120 @@
             line-height: 1.8;
         }
 
-        /* Recap Intro */
-        .recap-intro {
-            padding: 4rem 3rem;
-            background: var(--warm-white);
-        }
-
-        .recap-intro-content {
-            max-width: 800px;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .recap-intro h2 {
-            font-size: 2.25rem;
-            color: var(--charcoal);
-            margin-bottom: 1rem;
-        }
-
-        .recap-intro p {
-            font-size: 1.1rem;
-            color: var(--warm-gray);
-            line-height: 1.8;
-            margin-bottom: 1rem;
-        }
-
-        /* Photo Gallery */
+        /* Gallery Sections */
         .gallery-section {
             padding: 4rem 3rem;
-            background: var(--cream);
         }
 
         .gallery-container {
-            max-width: 1100px;
+            max-width: 900px;
             margin: 0 auto;
         }
 
         .gallery-header {
             text-align: center;
-            margin-bottom: 3rem;
+            margin-bottom: 2rem;
         }
+        .gallery-header h2 { font-size: 2.25rem; color: var(--charcoal); margin-bottom: 0.5rem; }
+        .gallery-header p { font-size: 1.1rem; color: var(--warm-gray); }
 
-        .gallery-header h2 {
-            font-size: 2.25rem;
-            color: var(--charcoal);
-            margin-bottom: 0.75rem;
-        }
-
-        .gallery-header p {
-            font-size: 1.1rem;
-            color: var(--warm-gray);
-        }
-
-        .gallery-grid {
+        .thumb-grid {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 1.5rem;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.75rem;
         }
 
-        .gallery-item {
-            border-radius: 1rem;
+        .thumb {
+            aspect-ratio: 1;
+            border-radius: 0.75rem;
             overflow: hidden;
-            position: relative;
-            aspect-ratio: 4/3;
             cursor: pointer;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
-
-        .gallery-item:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+        .thumb:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
         }
-
-        .gallery-item img {
+        .thumb img {
             width: 100%;
             height: 100%;
             object-fit: cover;
             display: block;
-            transition: transform 0.5s ease;
         }
 
-        .gallery-item:hover img {
-            transform: scale(1.05);
-        }
-
-        .gallery-item .caption {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: linear-gradient(transparent, rgba(0,0,0,0.7));
-            color: white;
-            padding: 2rem 1.25rem 1.25rem;
-            font-size: 0.95rem;
-            font-weight: 500;
-        }
-
-        .gallery-item.portrait {
-            aspect-ratio: 3/4;
-        }
-
-        /* Featured photo - full width */
-        .gallery-item.featured {
-            grid-column: 1 / -1;
-            aspect-ratio: 16/7;
-        }
-
-        /* Lightbox */
-        .lightbox {
+        /* Slideshow Lightbox */
+        .slideshow {
             display: none;
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0,0,0,0.9);
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.92);
             z-index: 2000;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
+        }
+        .slideshow.active { display: flex; }
+
+        .slideshow-close {
+            position: absolute;
+            top: 1rem; right: 1.5rem;
+            color: white;
+            font-size: 2.5rem;
             cursor: pointer;
+            border: none;
+            background: none;
+            z-index: 2001;
+            line-height: 1;
         }
 
-        .lightbox.active {
-            display: flex;
-        }
-
-        .lightbox img {
+        .slideshow-img-container {
             max-width: 90%;
-            max-height: 90%;
+            max-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .slideshow-img-container img {
+            max-width: 100%;
+            max-height: 80vh;
             object-fit: contain;
             border-radius: 0.5rem;
         }
 
-        .lightbox-close {
-            position: absolute;
-            top: 1.5rem;
-            right: 2rem;
+        .slideshow-caption {
             color: white;
-            font-size: 2.5rem;
+            font-size: 1rem;
+            margin-top: 1rem;
+            text-align: center;
+            opacity: 0.8;
+        }
+
+        .slideshow-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255,255,255,0.15);
+            border: none;
+            color: white;
+            font-size: 2rem;
+            width: 50px; height: 50px;
+            border-radius: 50%;
             cursor: pointer;
-            width: 50px;
-            height: 50px;
             display: flex;
             align-items: center;
             justify-content: center;
-            border: none;
-            background: none;
-            line-height: 1;
+            transition: background 0.2s;
+        }
+        .slideshow-nav:hover { background: rgba(255,255,255,0.3); }
+        .slideshow-prev { left: 1.5rem; }
+        .slideshow-next { right: 1.5rem; }
+
+        .slideshow-counter {
+            color: white;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+            opacity: 0.6;
         }
 
         /* Videos Section */
@@ -404,72 +287,134 @@
 
         .videos-header {
             text-align: center;
-            margin-bottom: 2rem;
+            margin-bottom: 2.5rem;
         }
+        .videos-header h2 { font-size: 2.25rem; color: var(--charcoal); margin-bottom: 0.5rem; }
+        .videos-header p { font-size: 1.1rem; color: var(--warm-gray); }
 
-        .videos-header h2 {
-            font-size: 2.25rem;
-            color: var(--charcoal);
-            margin-bottom: 0.75rem;
-        }
-
-        .videos-header p {
-            font-size: 1.1rem;
-            color: var(--warm-gray);
-        }
-
-        .video-placeholder {
+        .video-card {
+            display: flex;
+            gap: 1.5rem;
             background: var(--cream);
-            border: 2px dashed var(--sand);
             border-radius: 1.25rem;
-            padding: 3rem 2rem;
-            text-align: center;
-        }
-
-        .video-placeholder svg {
-            width: 48px;
-            height: 48px;
-            stroke: var(--warm-gray);
-            fill: none;
-            margin-bottom: 1rem;
-        }
-
-        .video-placeholder p {
-            font-size: 1.05rem;
-            color: var(--warm-gray);
-        }
-
-        .video-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-        }
-
-        .video-wrapper {
-            position: relative;
-            padding-bottom: 56.25%;
-            height: 0;
-            border-radius: 1rem;
             overflow: hidden;
-            background: var(--charcoal);
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--sand);
+            transition: box-shadow 0.3s ease, transform 0.2s ease;
+        }
+        .video-card:hover {
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            transform: translateY(-2px);
         }
 
-        .video-wrapper iframe {
-            position: absolute;
-            top: 0;
-            left: 0;
+        .video-thumb {
+            flex-shrink: 0;
+            width: 320px;
+            aspect-ratio: 16/9;
+            position: relative;
+            cursor: pointer;
+            overflow: hidden;
+        }
+        .video-thumb img {
             width: 100%;
             height: 100%;
-            border: none;
+            object-fit: cover;
+        }
+        .video-play-btn {
+            position: absolute;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            width: 56px; height: 56px;
+            background: var(--terracotta);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s, background 0.2s;
+        }
+        .video-thumb:hover .video-play-btn {
+            transform: translate(-50%, -50%) scale(1.1);
+            background: var(--terracotta-dark);
+        }
+        .video-play-btn svg { fill: white; margin-left: 3px; }
+
+        .video-info {
+            padding: 1.5rem 1.5rem 1.5rem 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .video-info h3 {
+            font-size: 1.25rem;
+            color: var(--charcoal);
+            margin-bottom: 0.5rem;
+        }
+        .video-info p {
+            font-size: 0.95rem;
+            color: var(--warm-gray);
+            line-height: 1.6;
+        }
+        .video-info .video-tag {
+            display: inline-block;
+            background: var(--terracotta);
+            color: white;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 0.25rem 0.75rem;
+            border-radius: 1rem;
+            margin-bottom: 0.5rem;
+            width: fit-content;
         }
 
-        /* Brochure Download */
+        .video-coming-soon {
+            opacity: 0.5;
+            pointer-events: none;
+        }
+        .video-coming-soon .video-play-btn { background: var(--warm-gray); }
+        .video-coming-soon .video-tag { background: var(--warm-gray); }
+
+        /* Video Lightbox */
+        .video-lightbox {
+            display: none;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.92);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+        .video-lightbox.active { display: flex; }
+        .video-lightbox-content {
+            width: 90%;
+            max-width: 960px;
+            aspect-ratio: 16/9;
+        }
+        .video-lightbox-content iframe {
+            width: 100%; height: 100%;
+            border: none;
+            border-radius: 0.5rem;
+        }
+        .video-lightbox-close {
+            position: absolute;
+            top: 1rem; right: 1.5rem;
+            color: white;
+            font-size: 2.5rem;
+            cursor: pointer;
+            border: none;
+            background: none;
+            z-index: 2001;
+            line-height: 1;
+        }
+
+        /* Brochure */
         .brochure-section {
             padding: 3rem;
             background: var(--cream);
             text-align: center;
         }
-
         .btn-primary {
             display: inline-flex;
             align-items: center;
@@ -485,7 +430,6 @@
             border: none;
             cursor: pointer;
         }
-
         .btn-primary:hover {
             background: var(--forest-light);
             transform: translateY(-2px);
@@ -498,7 +442,6 @@
             color: var(--warm-white);
             padding: 4rem 3rem 2rem;
         }
-
         .footer-content {
             max-width: 1200px;
             margin: 0 auto;
@@ -508,193 +451,63 @@
             padding-bottom: 3rem;
             border-bottom: 1px solid rgba(255,255,255,0.1);
         }
-
-        .footer-brand {
-            max-width: 350px;
-        }
-
-        .footer-logo {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .footer-tagline {
-            color: var(--terracotta);
-            font-style: italic;
-            font-family: 'Fraunces', serif;
-            font-size: 1.1rem;
-            margin-bottom: 1rem;
-        }
-
-        .footer-description {
-            font-size: 0.95rem;
-            opacity: 0.7;
-            line-height: 1.7;
-        }
-
-        .footer-links h4 {
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 1.25rem;
-            color: var(--warm-white);
-            font-family: 'Source Sans 3', sans-serif;
-            font-weight: 600;
-        }
-
-        .footer-links a {
-            display: block;
-            color: var(--warm-white);
-            opacity: 0.7;
-            text-decoration: none;
-            margin-bottom: 0.75rem;
-            font-size: 0.95rem;
-            transition: all 0.2s;
-        }
-
-        .footer-links a:hover {
-            opacity: 1;
-            color: var(--terracotta);
-        }
-
-        .footer-bottom {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding-top: 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 0.9rem;
-            opacity: 0.6;
-        }
+        .footer-brand { max-width: 350px; }
+        .footer-logo { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem; }
+        .footer-tagline { color: var(--terracotta); font-style: italic; font-family: 'Fraunces', serif; font-size: 1.1rem; margin-bottom: 1rem; }
+        .footer-description { font-size: 0.95rem; opacity: 0.7; line-height: 1.7; }
+        .footer-links h4 { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1.25rem; color: var(--warm-white); font-family: 'Source Sans 3', sans-serif; font-weight: 600; }
+        .footer-links a { display: block; color: var(--warm-white); opacity: 0.7; text-decoration: none; margin-bottom: 0.75rem; font-size: 0.95rem; transition: all 0.2s; }
+        .footer-links a:hover { opacity: 1; color: var(--terracotta); }
+        .footer-bottom { max-width: 1200px; margin: 0 auto; padding-top: 2rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; opacity: 0.6; }
 
         /* Responsive */
         @media (max-width: 900px) {
-            header {
-                padding: 0 1.5rem;
-            }
-
-            .mobile-menu-btn {
-                display: flex;
-            }
-
+            header { padding: 0 1.5rem; }
+            .mobile-menu-btn { display: flex; }
             nav#main-nav {
                 display: none;
                 position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
+                top: 100%; left: 0; right: 0;
                 background: var(--cream);
                 flex-direction: column;
-                padding: 1.5rem;
-                gap: 0;
+                padding: 1.5rem; gap: 0;
                 box-shadow: 0 10px 30px rgba(0,0,0,0.1);
                 z-index: 100;
             }
-
-            nav#main-nav.active {
-                display: flex;
-            }
-
-            nav a {
-                padding: 1rem 0;
-                border-bottom: 1px solid var(--sand);
-                font-size: 1rem;
-            }
-
-            nav a:last-child {
-                border-bottom: none;
-            }
-
-            nav .nav-cta {
-                margin-top: 1rem;
-                text-align: center;
-            }
-
-            .logo img {
-                height: 180px;
-            }
+            nav#main-nav.active { display: flex; }
+            nav a { padding: 1rem 0; border-bottom: 1px solid var(--sand); font-size: 1rem; }
+            nav a:last-child { border-bottom: none; }
+            nav .nav-cta { margin-top: 1rem; text-align: center; }
+            .logo img { height: 180px; }
         }
 
         @media (max-width: 768px) {
-            header {
-                padding: 1rem 1.5rem;
-            }
+            header { padding: 1rem 1.5rem; }
+            .logo img { height: 100px; }
+            .mobile-menu-btn { width: 32px; height: 24px; }
+            .mobile-menu-btn span { height: 3px; }
+            .page-hero { padding: 3rem 1.5rem; }
+            .page-hero h1 { font-size: 2.25rem; }
+            .page-hero .subtitle { font-size: 1.2rem; }
 
-            .logo img {
-                height: 100px;
-            }
+            .gallery-section, .videos-section, .brochure-section { padding: 3rem 1.5rem; }
+            .thumb-grid { grid-template-columns: repeat(3, 1fr); }
 
-            .mobile-menu-btn {
-                width: 32px;
-                height: 24px;
-            }
+            .video-card { flex-direction: column; }
+            .video-thumb { width: 100%; }
+            .video-info { padding: 1.25rem; }
 
-            .mobile-menu-btn span {
-                height: 3px;
-            }
+            .footer-content { grid-template-columns: 1fr; gap: 2rem; }
+            .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+        }
 
-            .page-hero {
-                padding: 3rem 1.5rem;
-            }
-
-            .page-hero h1 {
-                font-size: 2.25rem;
-            }
-
-            .page-hero .subtitle {
-                font-size: 1.2rem;
-            }
-
-            .gallery-section,
-            .recap-intro,
-            .videos-section,
-            .brochure-section {
-                padding: 3rem 1.5rem;
-            }
-
-            .gallery-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .gallery-item.featured {
-                aspect-ratio: 4/3;
-            }
-
-            .gallery-item.portrait {
-                aspect-ratio: 3/4;
-            }
-
-            .footer-content {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-                gap: 1rem;
-                text-align: center;
-            }
+        @media (max-width: 480px) {
+            .thumb-grid { grid-template-columns: repeat(2, 1fr); }
         }
 
         /* Animations */
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .fade-in {
-            animation: fadeInUp 0.6s ease forwards;
-        }
-
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .fade-in { animation: fadeInUp 0.6s ease forwards; }
         .fade-in-delay-1 { animation-delay: 0.1s; opacity: 0; }
         .fade-in-delay-2 { animation-delay: 0.2s; opacity: 0; }
         .fade-in-delay-3 { animation-delay: 0.3s; opacity: 0; }
@@ -709,15 +522,68 @@
             btn.classList.toggle('active');
         }
 
-        function openLightbox(src) {
-            var lightbox = document.getElementById('lightbox');
-            document.getElementById('lightbox-img').src = src;
+        var slideshowPhotos = [];
+        var slideshowIndex = 0;
+
+        function openSlideshow(category, index) {
+            slideshowPhotos = categories[category];
+            slideshowIndex = index;
+            showSlide();
+            document.getElementById('slideshow').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeSlideshow() {
+            document.getElementById('slideshow').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function prevSlide() {
+            slideshowIndex = (slideshowIndex - 1 + slideshowPhotos.length) % slideshowPhotos.length;
+            showSlide();
+        }
+
+        function nextSlide() {
+            slideshowIndex = (slideshowIndex + 1) % slideshowPhotos.length;
+            showSlide();
+        }
+
+        function showSlide() {
+            var photo = slideshowPhotos[slideshowIndex];
+            document.getElementById('slideshow-img').src = photo.src;
+            document.getElementById('slideshow-caption').textContent = photo.caption;
+            document.getElementById('slideshow-counter').textContent = (slideshowIndex + 1) + ' / ' + slideshowPhotos.length;
+        }
+
+        var categories = {
+            summit: [
+                { src: 'gallery/summit-main-room.jpg', caption: 'Main session at Hoffman Building' },
+                { src: 'gallery/summit-panel.jpg', caption: 'Panel discussion' },
+                { src: 'gallery/summit-display-tables.jpg', caption: 'Display tables and networking' },
+                { src: 'gallery/summit-lunch.jpg', caption: 'Lunch and fellowship' }
+            ],
+            tour: [
+                { src: 'gallery/tour-group.jpg', caption: 'Baltimore city tour group' },
+                { src: 'gallery/tour-beehives.jpg', caption: 'Urban beekeeping' },
+                { src: 'gallery/tour-garden.jpg', caption: 'Community garden' },
+                { src: 'gallery/tour-workshop.jpg', caption: 'Local workshop' },
+                { src: 'gallery/tour-neighborhood.jpg', caption: 'Hampden neighborhood' },
+                { src: 'gallery/tour-pottery.jpg', caption: 'Local pottery studio' },
+                { src: 'gallery/tour-church.jpg', caption: 'Hampden Church' },
+                { src: 'gallery/tour-church-sign.jpg', caption: 'Hampden Mennonite Church & School' }
+            ]
+        };
+
+        function openVideoLightbox(videoId) {
+            var lightbox = document.getElementById('video-lightbox');
+            document.getElementById('video-player').src = 'https://www.youtube.com/embed/' + videoId + '?autoplay=1&rel=0';
             lightbox.classList.add('active');
             document.body.style.overflow = 'hidden';
         }
 
-        function closeLightbox() {
-            var lightbox = document.getElementById('lightbox');
+        function closeVideoLightbox() {
+            var lightbox = document.getElementById('video-lightbox');
+            document.getElementById('video-player').src = '';
             lightbox.classList.remove('active');
             document.body.style.overflow = '';
         }
@@ -741,7 +607,7 @@
         </nav>
     </header>
 
-    <!-- Hero Banner -->
+    <!-- Hero -->
     <section class="page-hero">
         <span class="summit-badge fade-in">June 26 &ndash; 27, 2026</span>
         <h1 class="fade-in fade-in-delay-1">The First Ur-BAM Summit</h1>
@@ -749,90 +615,123 @@
         <p class="hero-description fade-in fade-in-delay-3">Thank you to all who joined us for the First Ur-BAM Summit 2026! We had a great day of fellowship, inspiration, and encouragement to press on.</p>
     </section>
 
-    <!-- Photo Gallery -->
-    <section class="gallery-section">
-        <div class="gallery-container">
-            <div class="gallery-header">
-                <h2>Summit Highlights</h2>
-                <p>Photos from the event</p>
-            </div>
-            <div class="gallery-grid">
-                <div class="gallery-item featured" onclick="openLightbox('gallery/summit-main-room.jpg')">
-                    <img src="gallery/summit-main-room.jpg" alt="Ur-BAM Summit main session with attendees gathered around tables" loading="lazy">
-                    <div class="caption">Main session at Hoffman Building</div>
-                </div>
-                <div class="gallery-item" onclick="openLightbox('gallery/summit-panel.jpg')">
-                    <img src="gallery/summit-panel.jpg" alt="Panel discussion with speakers sharing their stories" loading="lazy">
-                    <div class="caption">Panel discussion</div>
-                </div>
-                <div class="gallery-item" onclick="openLightbox('gallery/summit-display-tables.jpg')">
-                    <img src="gallery/summit-display-tables.jpg" alt="Attendees browsing display tables and connecting" loading="lazy">
-                    <div class="caption">Display tables and networking</div>
-                </div>
-                <div class="gallery-item" onclick="openLightbox('gallery/summit-lunch.jpg')">
-                    <img src="gallery/summit-lunch.jpg" alt="Fellowship during the lunch break" loading="lazy">
-                    <div class="caption">Lunch and fellowship</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- City Tour Photos -->
+    <!-- Summit Photos -->
     <section class="gallery-section" style="background: var(--warm-white);">
         <div class="gallery-container">
             <div class="gallery-header">
-                <h2>Baltimore City Tour</h2>
-                <p>Photos from the neighborhood tour</p>
+                <h2>Summit Highlights</h2>
+                <p>Click a photo to view</p>
             </div>
-            <div class="gallery-grid">
-                <div class="gallery-item featured" onclick="openLightbox('gallery/tour-group.jpg')">
-                    <img src="gallery/tour-group.jpg" alt="Group photo from the Baltimore city tour" loading="lazy">
-                    <div class="caption">Baltimore city tour group</div>
-                </div>
-                <div class="gallery-item portrait" onclick="openLightbox('gallery/tour-beehives.jpg')">
-                    <img src="gallery/tour-beehives.jpg" alt="Urban beekeeping on a rooftop in Baltimore" loading="lazy">
-                    <div class="caption">Urban beekeeping</div>
-                </div>
-                <div class="gallery-item portrait" onclick="openLightbox('gallery/tour-garden.jpg')">
-                    <img src="gallery/tour-garden.jpg" alt="Community garden beds along a sidewalk" loading="lazy">
-                    <div class="caption">Community garden</div>
-                </div>
-                <div class="gallery-item" onclick="openLightbox('gallery/tour-workshop.jpg')">
-                    <img src="gallery/tour-workshop.jpg" alt="Woodworking workshop" loading="lazy">
-                    <div class="caption">Local workshop</div>
-                </div>
-                <div class="gallery-item portrait" onclick="openLightbox('gallery/tour-neighborhood.jpg')">
-                    <img src="gallery/tour-neighborhood.jpg" alt="Exploring the Hampden neighborhood" loading="lazy">
-                    <div class="caption">Hampden neighborhood</div>
-                </div>
-                <div class="gallery-item portrait" onclick="openLightbox('gallery/tour-pottery.jpg')">
-                    <img src="gallery/tour-pottery.jpg" alt="Visiting a local pottery studio in Hampden" loading="lazy">
-                    <div class="caption">Local pottery studio</div>
-                </div>
-                <div class="gallery-item portrait" onclick="openLightbox('gallery/tour-church.jpg')">
-                    <img src="gallery/tour-church.jpg" alt="Hampden Church in Baltimore" loading="lazy">
-                    <div class="caption">Hampden Church</div>
-                </div>
-                <div class="gallery-item portrait" onclick="openLightbox('gallery/tour-church-sign.jpg')">
-                    <img src="gallery/tour-church-sign.jpg" alt="Future site of Hampden Mennonite Church and Hampden Christian School" loading="lazy">
-                    <div class="caption">Hampden Mennonite Church &amp; School</div>
-                </div>
+            <div class="thumb-grid">
+                <div class="thumb" onclick="openSlideshow('summit', 0)"><img src="gallery/summit-main-room.jpg" alt="Main session" loading="lazy"></div>
+                <div class="thumb" onclick="openSlideshow('summit', 1)"><img src="gallery/summit-panel.jpg" alt="Panel discussion" loading="lazy"></div>
+                <div class="thumb" onclick="openSlideshow('summit', 2)"><img src="gallery/summit-display-tables.jpg" alt="Display tables" loading="lazy"></div>
+                <div class="thumb" onclick="openSlideshow('summit', 3)"><img src="gallery/summit-lunch.jpg" alt="Lunch" loading="lazy"></div>
             </div>
         </div>
     </section>
 
-    <!-- Videos Section -->
+    <!-- Tour Photos -->
+    <section class="gallery-section" style="background: var(--cream);">
+        <div class="gallery-container">
+            <div class="gallery-header">
+                <h2>Baltimore City Tour</h2>
+                <p>Click a photo to view</p>
+            </div>
+            <div class="thumb-grid">
+                <div class="thumb" onclick="openSlideshow('tour', 0)"><img src="gallery/tour-group.jpg" alt="Tour group" loading="lazy"></div>
+                <div class="thumb" onclick="openSlideshow('tour', 1)"><img src="gallery/tour-beehives.jpg" alt="Beekeeping" loading="lazy"></div>
+                <div class="thumb" onclick="openSlideshow('tour', 2)"><img src="gallery/tour-garden.jpg" alt="Garden" loading="lazy"></div>
+                <div class="thumb" onclick="openSlideshow('tour', 3)"><img src="gallery/tour-workshop.jpg" alt="Workshop" loading="lazy"></div>
+                <div class="thumb" onclick="openSlideshow('tour', 4)"><img src="gallery/tour-neighborhood.jpg" alt="Neighborhood" loading="lazy"></div>
+                <div class="thumb" onclick="openSlideshow('tour', 5)"><img src="gallery/tour-pottery.jpg" alt="Pottery studio" loading="lazy"></div>
+                <div class="thumb" onclick="openSlideshow('tour', 6)"><img src="gallery/tour-church.jpg" alt="Hampden Church" loading="lazy"></div>
+                <div class="thumb" onclick="openSlideshow('tour', 7)"><img src="gallery/tour-church-sign.jpg" alt="Church sign" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos -->
     <section class="videos-section" id="videos">
         <div class="videos-container">
             <div class="videos-header">
-                <h2>Summit Videos</h2>
-                <p>Recordings from the event</p>
+                <h2>Summit Talks</h2>
+                <p>Watch the talks from the Ur-BAM Summit</p>
             </div>
-            <div class="video-placeholder">
-                <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                </svg>
-                <p>Videos from the summit are coming soon. Check back for recordings of the talks and discussions.</p>
+
+            <!-- Opening Message -->
+            <div class="video-card">
+                <div class="video-thumb" onclick="openVideoLightbox('-asLzI5OwS0')">
+                    <img src="https://img.youtube.com/vi/-asLzI5OwS0/hqdefault.jpg" alt="Opening Message thumbnail">
+                    <div class="video-play-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <span class="video-tag">Opening Message</span>
+                    <h3>The Moravians</h3>
+                    <p>The opening message of the Ur-BAM Summit exploring the legacy of the Moravian movement and its relevance to urban mission today.</p>
+                </div>
+            </div>
+
+            <!-- Urban Business -->
+            <div class="video-card video-coming-soon">
+                <div class="video-thumb">
+                    <img src="https://placehold.co/320x180/2C2626/6B5A5A?text=Coming+Soon" alt="Urban Business Discussion">
+                    <div class="video-play-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <span class="video-tag">Urban Business</span>
+                    <h3>Urban Business Discussion</h3>
+                    <p>Talks and discussion on starting and running businesses in urban communities as a means of mission and neighborhood renewal.</p>
+                </div>
+            </div>
+
+            <!-- Urban Life -->
+            <div class="video-card video-coming-soon">
+                <div class="video-thumb">
+                    <img src="https://placehold.co/320x180/2C2626/6B5A5A?text=Coming+Soon" alt="Urban Life Discussion">
+                    <div class="video-play-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <span class="video-tag">Urban Life</span>
+                    <h3>Urban Life Discussion</h3>
+                    <p>Speakers share about the realities and blessings of daily life in urban neighborhoods and how families can thrive in the city.</p>
+                </div>
+            </div>
+
+            <!-- Urban Farming -->
+            <div class="video-card video-coming-soon">
+                <div class="video-thumb">
+                    <img src="https://placehold.co/320x180/2C2626/6B5A5A?text=Coming+Soon" alt="Urban Farming Discussion">
+                    <div class="video-play-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <span class="video-tag">Urban Farming</span>
+                    <h3>Urban Farming Discussion</h3>
+                    <p>A look at community gardens, urban agriculture, and how growing food in the city connects neighbors and builds community.</p>
+                </div>
+            </div>
+
+            <!-- Closing -->
+            <div class="video-card video-coming-soon">
+                <div class="video-thumb">
+                    <img src="https://placehold.co/320x180/2C2626/6B5A5A?text=Coming+Soon" alt="Closing Message">
+                    <div class="video-play-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <span class="video-tag">Closing Message</span>
+                    <h3>Closing Message</h3>
+                    <p>The closing message of the summit, encouraging attendees to press on in faith and mission in their communities.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -845,10 +744,24 @@
         </a>
     </section>
 
-    <!-- Lightbox -->
-    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-        <button class="lightbox-close" aria-label="Close">&times;</button>
-        <img id="lightbox-img" src="" alt="Full size photo">
+    <!-- Photo Slideshow -->
+    <div class="slideshow" id="slideshow">
+        <button class="slideshow-close" onclick="closeSlideshow()" aria-label="Close">&times;</button>
+        <button class="slideshow-nav slideshow-prev" onclick="event.stopPropagation(); prevSlide()" aria-label="Previous">&#8249;</button>
+        <div class="slideshow-img-container">
+            <img id="slideshow-img" src="" alt="Photo">
+        </div>
+        <div class="slideshow-caption" id="slideshow-caption"></div>
+        <div class="slideshow-counter" id="slideshow-counter"></div>
+        <button class="slideshow-nav slideshow-next" onclick="event.stopPropagation(); nextSlide()" aria-label="Next">&#8250;</button>
+    </div>
+
+    <!-- Video Lightbox -->
+    <div class="video-lightbox" id="video-lightbox" onclick="closeVideoLightbox()">
+        <button class="video-lightbox-close" aria-label="Close">&times;</button>
+        <div class="video-lightbox-content" onclick="event.stopPropagation()">
+            <iframe id="video-player" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
     </div>
 
     <footer>
@@ -890,7 +803,14 @@
         });
 
         document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'Escape') {
+                closeSlideshow();
+                closeVideoLightbox();
+            }
+            if (document.getElementById('slideshow').classList.contains('active')) {
+                if (e.key === 'ArrowLeft') prevSlide();
+                if (e.key === 'ArrowRight') nextSlide();
+            }
         });
     </script>
 </body>
