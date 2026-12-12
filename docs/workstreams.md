@@ -10,7 +10,7 @@ are changed, and which locks are currently held.
 2. Create a branch (and a git worktree if others are working too): `ws/<workstream>/<short-task>`.
 3. Edit **only** paths your workstream owns. Reading anything is fine.
 4. Need a change in someone else's paths or in a shared part? See § 3.
-5. Open a PR per [`AGENTS.md`](../AGENTS.md) § 6. Stephen reviews and merges.
+5. Open a PR, tick [`AGENTS.md`](../AGENTS.md) § 6, merge it and check the live site (§ 5a).
 
 ## 2. Workstreams and owned paths
 

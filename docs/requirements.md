@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | v1.0 — describes the **live site as of 2026-12-12** (commit `c4d4b70`). Awaiting review by the Ur-BAM team. |
+| **Status** | v1.0 — describes the **live site as of 2026-12-12** (commit `c4d4b70`). Reviewed by the developer 2026-12-12. |
 | **Owner** | Stephen Stoltzfus (developer) |
 | **Last updated** | 2026-12-12 |
 | **Source** | The live site · [Source material](source/README.md) (white paper, summit brochure) |
@@ -161,3 +161,4 @@ Commits, pull requests and HTML comments reference these IDs (see [`AGENTS.md`](
 | Date | Change | By |
 |---|---|---|
 | 2026-12-12 | First version, written from the live site so future changes can reference IDs. | Stephen (with Claude) |
+| 2026-12-12 | Reviewed and accepted by the developer. NFR-02: agents merge their own PRs (AGENTS.md § 5a). | Stephen (with Claude) |

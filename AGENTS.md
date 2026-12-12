@@ -41,8 +41,10 @@ serves the site from it). Anything you commit can be read by anyone.
 3. **Reference requirement IDs** in every commit message, PR title/description, and in an HTML
    comment above any non-obvious markup that exists because of a requirement:
    `<!-- SUM-05: audio player + MP3 download for each talk -->`.
-4. **Never push to `main` without the developer's OK.** `main` is the live site. Work on a branch,
-   open a pull request, and let Stephen merge it (§ 5).
+4. **Agents commit, open the PR, and merge — through a pull request, never straight to `main`.**
+   `main` is the live site. The developer has authorised agents to do the whole cycle themselves
+   once a task is asked for: branch → commit → push → pull request → merge → check the live site
+   (§ 5a). Never commit or push directly to `main`, and never force-push it.
 5. **Public repository — nothing private.** No passwords, API keys, private phone numbers or home
    addresses, form submissions, sign-up lists, or unpublished drafts. Contact details that are
    already on the public site (e.g. `connect.urbam@gmail.com`) are fine.
@@ -89,6 +91,30 @@ Never renumber or reuse requirement IDs. Strike through dropped ones.
   before starting; release it when merged.
 - If you find work outside your task, note it in your PR description under "Follow-ups" — don't do it.
 
+## 5a. Committing and publishing (standard practice)
+
+Agents don't need to ask before committing, pushing their branch, opening a PR, or merging it.
+For every task the developer asks for:
+
+1. **Branch** off an up-to-date `main` (§ 5 naming).
+2. **Commit** in small, logical steps using the § 8 commit format, ending with your tool's
+   co-author line.
+3. **Push** the branch and **open a PR** (`gh pr create`) whose description lists requirement IDs,
+   what changed, screenshots for visual changes, and follow-ups.
+4. **Merge** it yourself (`gh pr merge --squash --delete-branch`) once every box in § 6 is ticked.
+5. **Check the live site** (architecture § 6): the Pages publish succeeded and the changed pages look
+   right on ur-bam.com. If anything is wrong, fix it at once with a `git revert` PR.
+6. **Report** to the developer: the PR link, what went live, and anything you couldn't check.
+
+**Stop and ask first instead of merging** when the change:
+- alters the look or layout beyond what the task asked (rule 2), or wording of beliefs or team bios
+  on the About page (see [OQ-06](docs/open-questions.md#oq-06));
+- renames or deletes a page, PDF or MP3 (rule 11), or touches `CNAME` or GitHub/domain settings;
+- deletes files, rewrites history, or affects the forms' Google Apps Scripts;
+- fails any § 6 check you can't fix.
+
+In those cases, open the PR, leave it unmerged, and tell the developer why.
+
 ## 6. Definition of done
 
 A task is done when **all** of these are true:
@@ -112,7 +138,9 @@ A task is done when **all** of these are true:
 ```
 npx http-server . -p 8080 -c-1    # local preview at http://localhost:8080 (clean URLs work)
 git switch -c ws/<area>/<task>    # start a task
-gh pr create                      # open a pull request for Stephen to review
+git push -u origin HEAD           # push the branch
+gh pr create                      # open the pull request
+gh pr merge --squash --delete-branch   # merge it (after § 6 is done) → goes live
 gh api repos/stephenharmonyacresfarm/stephenharmonyacresfarm.github.io/pages/builds/latest
                                   # after a merge: check the GitHub Pages publish succeeded
 ```

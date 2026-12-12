@@ -41,8 +41,9 @@ next event.
 
 ### OQ-06
 **Who besides Stephen can approve changes?** Should another Ur-BAM team member review content
-changes (wording, beliefs, bios) before they go live? **Recommendation:** Stephen merges; anything
-that changes the About page wording or team bios gets a team member's OK first.
+changes (wording, beliefs, bios) before they go live? Agents now merge routine changes themselves
+([`AGENTS.md`](../AGENTS.md) § 5a). **Recommendation:** anything that changes the About page
+wording or team bios waits for a team member's OK before merging.
 
 ---
 

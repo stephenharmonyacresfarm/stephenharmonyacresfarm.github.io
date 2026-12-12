@@ -9,9 +9,11 @@ branch.
 
 - [x] Document the live site: requirements with IDs, architecture, design system, rules for agents
 - [x] Keep the docs off ur-bam.com (`_config.yml`, [ADR 0002](decisions/0002-docs-in-repo-not-on-site.md))
-- [ ] Ur-BAM team reviews `requirements.md` (does it describe the site correctly?)
+- [x] Developer reviews `requirements.md` (done 2026-12-12)
 - [ ] Answer the open questions in [`open-questions.md`](open-questions.md)
-- [ ] Turn on branch protection for `main` (require a pull request) so changes go through review
+- [x] Agents commit, push, open and merge their own PRs ([`AGENTS.md`](../AGENTS.md) § 5a)
+- [ ] Turn on branch protection for `main`: require a pull request (no required reviewers, so
+      agents can still merge their own PRs) and block force-pushes
 - [ ] Decide which candidates below to approve
 
 ## Approved

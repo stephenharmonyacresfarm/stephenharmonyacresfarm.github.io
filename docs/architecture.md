@@ -24,7 +24,7 @@ How the site is built and published. **What** it does is in [`requirements.md`](
    └──────────────────────────────┘        └───────────────────────────────┘
             ▲
             │  merge to main = publish (1–2 minutes)
-   Developer / agents work on branches → pull request → Stephen merges
+   Developer / agents work on branches → pull request → agent merges (AGENTS.md § 5a)
 ```
 
 - **No build step.** Each `.html` file is a complete page: its own `<style>` in `<head>` and its own
