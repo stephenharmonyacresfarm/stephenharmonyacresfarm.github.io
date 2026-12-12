@@ -1,0 +1,14 @@
+# GitHub Pages (Jekyll) settings for ur-bam.com.
+#
+# The website is the plain HTML files in this folder. They are published as-is.
+# The files below are project documentation for the people (and AI agents) who
+# work on the site. They stay in the repository but are NOT published to
+# ur-bam.com. See docs/decisions/0002-docs-in-repo-not-on-site.md.
+#
+# If you add a new documentation file or folder at the top level, add it here.
+exclude:
+  - README.md
+  - AGENTS.md
+  - CLAUDE.md
+  - docs/
+  - mockups/

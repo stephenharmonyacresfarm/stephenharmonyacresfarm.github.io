@@ -1,0 +1,101 @@
+# Design system
+
+| | |
+|---|---|
+| **Status** | Describes the **approved, live design** as of 2026-12-12. Keep it. |
+| **Last updated** | 2026-12-12 |
+
+Warm, hopeful and grounded: cream paper, terracotta accents, deep brown headings, a classic serif
+for headings. **This is the look to preserve.** New sections and pages reuse what's here; don't
+introduce new colours, fonts or button styles without the developer's OK
+([`AGENTS.md`](../AGENTS.md) rule 2).
+
+The live pages are the visual reference. Where this document and a page disagree, the page wins
+and this document gets corrected.
+
+## Principles
+
+1. **Calm sections.** Each band has one heading, a short paragraph or a few cards, and at most one
+   or two buttons.
+2. **Warm, not loud.** Terracotta is the only strong colour; use it for buttons, accents and the
+   highlighted menu item — not for large backgrounds.
+3. **Serif headings, sans body.** Fraunces for headings, Source Sans 3 for everything else.
+4. **Soft motion.** Cards fade up gently as they scroll into view. No other animation.
+
+## Colour tokens
+
+Defined in the `:root { … }` block at the top of **every** page's `<style>`. The four blocks are
+identical today — keep them that way.
+
+| Token | Value | Use |
+|---|---|---|
+| `--cream` | `#FAF5F3` | page background |
+| `--warm-white` | `#FFFAF8` | cards, light buttons, text on dark/terracotta |
+| `--sand` | `#EBDDD8` | alternating section bands, borders |
+| `--terracotta` | `#C94038` | primary buttons, accents, "Summit 2026" menu button |
+| `--terracotta-dark` | `#A8322B` | hover/pressed state of terracotta |
+| `--gold` | `#C97B62` | secondary accent (numbers, small highlights) |
+| `--forest` | `#4A2D2D` | deep brown — dark bands, footer |
+| `--forest-light` | `#5E3D3D` | hover on deep brown |
+| `--charcoal` | `#2C2626` | body text, headings |
+| `--warm-gray` | `#6B5A5A` | secondary text |
+
+(The names `--forest` and `--forest-light` are historical — the colours are deep browns. Don't
+rename them; every page uses them.)
+
+## Type
+
+| Role | Font | Notes |
+|---|---|---|
+| Headings `h1–h4` | **Fraunces**, serif | weights 300/500/700 + italic 400; line-height 1.2 |
+| Body, buttons, menu | **Source Sans 3**, sans-serif | weights 400/500/600; line-height 1.7 |
+| Hero title | Fraunces, `clamp(2.5rem, 5vw, 4rem)` | slight negative letter-spacing |
+
+Both fonts load from Google Fonts with the same `<link>` on every page.
+
+## Spacing & layout
+
+| Thing | Value |
+|---|---|
+| Section padding | `6rem 3rem` desktop; reduced on phones |
+| Content width | `max-width: 1200px` for grids; `700–800px` for reading text |
+| Card corners | `0.75rem`–`1.5rem` |
+| Button corners | `2rem` (pill) |
+| Photos/avatars | round (`50%`) for team photos |
+| Background texture | a very faint grain overlay (`body::before`, 3 % opacity) on every page |
+
+### Breakpoints
+
+Used with `@media (max-width: …)`:
+
+| Width | What changes |
+|---|---|
+| 1024 px | wide grids reduce columns |
+| 900 px | two-column sections stack |
+| 768 px | **phone layout**: menu collapses behind ☰, single column, smaller padding |
+| 600 / 480 px | small-phone tweaks (galleries, form fields) |
+
+## Components
+
+| Component | Where | Notes |
+|---|---|---|
+| **Announcement bar** | top of Home | one line on terracotta, white text, underlined link |
+| **Header** | Home, About, Summit (Speaker page: logo only) | logo left (links Home), menu right; last item is a terracotta pill button (`.nav-cta`) |
+| **Mobile menu** | Home, About, Summit | ☰ button (`.mobile-menu-btn`) toggles `#main-nav.active`; animates to ✕ |
+| **Primary button** (`.btn-primary`) | everywhere | terracotta pill, warm-white text, 600 weight, `1rem 2rem` padding |
+| **Secondary button** (`.btn-secondary`) | everywhere | warm-white pill, charcoal text |
+| **Page hero** (`.page-hero`, `.about-page-hero`) | inner pages | centred heading + short line on a soft band |
+| **Problem / pillar cards** | Home | white cards with heading + sentence; pillars numbered 01/02/03 in gold |
+| **Scripture quote** | About | italic Fraunces with "— Reference" line |
+| **Team card** | About | round photo, name, bio |
+| **Photo gallery + slideshow** | Summit | thumbnail grid → full-screen viewer with caption, counter, ‹ › and ✕ |
+| **Video card + lightbox** | Home, Summit | YouTube thumbnail with play button → pop-up player |
+| **Audio row** | Summit | native `<audio controls>` + "MP3" download pill (`.audio-download`) |
+| **Form** | Home, Speaker | rounded inputs, terracotta submit, "Sending…" state, light-green success / light-red error panels (`#2e7d32` / `#c62828` text — the only colours outside the tokens) |
+| **Footer** | Home, About, Summit | deep-brown band: footer logo, tagline, description, two link columns, bottom bar |
+
+## Images
+
+- Logos: `logo.png` (header), `logo-footer.png` (footer, light version), `favicon.png`.
+- New photos: JPG, max ~2000 px wide, aim under ~500 KB. Team photos square.
+- Always write meaningful `alt` text.
