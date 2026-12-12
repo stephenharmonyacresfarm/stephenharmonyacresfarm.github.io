@@ -31,6 +31,7 @@ Commits, pull requests and HTML comments reference these IDs (see [`AGENTS.md`](
 | `ABT` | Who We Are page (`/about`) |
 | `SUM` | Summit 2026 recap page (`/summit-2026`) |
 | `S27` | Summit 2027 page (`/summit-2027`) |
+| `EVT` | Past Events page (`/past-events`) |
 | `SPK` | Hidden speaker submission page (`/speaker-submit`) |
 | `FORM` | Newsletter sign-up |
 | `NFR` | Non-functional (hosting, speed, privacy, accessibility) |
@@ -83,21 +84,22 @@ Commits, pull requests and HTML comments reference these IDs (see [`AGENTS.md`](
 | NAV-03 | On phones the menu collapses behind a menu (☰) button; tapping a menu link closes it. | Live |
 | NAV-04 | The home page has an **announcement bar** above the header for the current news. Today: "The 2026 Ur-BAM Summit has wrapped! See the Recap →". | Live |
 | NAV-05 | Every public page ends with the same footer: footer logo, tagline, short description, "Learn More" links (About Ur-BAM, Who We Are, What We Do, Summit 2026), "Connect" (Contact Us), copyright line and "Locally Owned Enterprise for Lasting Neighborhood Renewal". | Live |
-| NAV-07 | **One menu on every page** (Home, About, Summit 2026, Summit 2027): Home · About · Who We Are · What We Do · Contact · and the current summit as the highlighted button (**Summit 2027** → `/summit-2027`). On inner pages, About / What We Do / Contact go to the Home page sections (`/#about`, `/#what-we-do`, `/#contact`). The footer's "Learn More" column also links **Summit 2026 Recap**. | Live |
-| NAV-08 | Announcement bar (NAV-04) text: "Save the date: Ur-BAM Summit 2027 · June 25–26 · Baltimore, MD" with a "Details →" link to `/summit-2027`. | Live |
+| NAV-07 | **One menu on every page** (Home, About, Summit 2026, Summit 2027, Past Events): Home · About · Who We Are · What We Do · Contact · **Past Events** · and the current summit as the highlighted button (**Summit 2027** → `/summit-2027`). On inner pages, About / What We Do / Contact go to the Home page sections (`/#about`, `/#what-we-do`, `/#contact`). The footer's "Learn More" column also links **Summit 2027** and **Past Events**. Labels stay on one line at every width (see design-system Header). | Live |
+| NAV-08 | Announcement bar (NAV-04) text: "Registration for Ur-BAM Summit 2027 opens March 1" with a "Get updates →" link to the sign-up (`#contact`). (Was "Save the date…" until the hero took that role, HOME-10.) | Live |
 | NAV-06 | The speaker submission page shows only the logo (linking Home) — no menu or site footer (it's a stand-alone form page). | Live |
 
 ## 3. Home page (`HOME`)
 
 | ID | Requirement | Status |
 |---|---|---|
-| HOME-01 | **Hero**: a muted, looping YouTube video plays as the background (video `fUakaLffY1M`), with the title "Urban – Business as Mission", the line "Transforming our business mindset into a lifestyle of mission", a one-sentence description, and buttons **Summit 2026 Recap**, **Learn More** and **Watch Video**. | Live |
-| HOME-02 | **Watch Video** opens the same video with sound in a pop-up player (lightbox) that closes with ✕, a click outside, or Esc. | Live |
+| ~~HOME-01~~ | ~~**Hero**: muted looping YouTube background video with "Transforming our business mindset…" headline and Summit 2026 Recap / Learn More / Watch Video buttons.~~ Replaced 2026-12-12 by HOME-10. | — |
+| HOME-02 | **Watch Video** opens the Ur-BAM video (YouTube `fUakaLffY1M`) with sound in a pop-up player (lightbox) that closes with ✕, a click outside, or Esc. | Live |
 | HOME-03 | **Why This Initiative?** (`#about`): the problem in two short paragraphs, "Ur-BAM exists to make the connections that close this gap", and three cards: No Clear On-Ramps · Trusted Local Partnerships · Patient Capital. | Live |
 | HOME-04 | **What Is Ur-BAM?** (`#what-we-do`): a paragraph and three numbered pillars — 01 Connect · 02 Convene · 03 Empower. | Live |
 | HOME-05 | **Want to Know More About Us?** band with a **Who We Are** button to `/about`. | Live |
 | HOME-06 | **Invitation** band with a **Join the Community** button (jumps to sign-up). | Live |
 | HOME-07 | **Stay Connected** (`#contact`): email `connect.urbam@gmail.com`, a link to the Ur-BAM Telegram community, and the newsletter sign-up form (FORM-01). | Live |
+| HOME-10 | **Save the Date hero** (in the spirit of the Caleb Summit home page — idea only): a collage of four photos from the 2026 summit and Baltimore tour (full room and two speakers — stills from the 2026 recap video — plus the tour group and a workshop; web-sized copies in `home/`) under a deep-brown overlay; centred on it: "Urban – Business as Mission" label, a date pill "Save the Date · Friday & Saturday, June 25–26, 2027", the title **Ur-BAM Summit 2027** ("2027" in gold), "Baltimore, MD · Registration opens March 1", the mission line, and buttons **Summit 2027 Details** (→ `/summit-2027`), **2026 Recap** (→ `/summit-2026`) and **Watch Video** (HOME-02). Four photos side by side on desktop; 2 × 2 on phones. | Live |
 
 ## 4. Who We Are (`ABT`)
 
@@ -133,6 +135,15 @@ Source: the "Save the Date — Summit 2027" graphic (2026-12-12), kept at `summi
 | S27-05 | The save-the-date graphic shown on the page, with a **Download the Save the Date** button so people can share it. | Live |
 | S27-06 | A short "Last year" band linking to the **Summit 2026 Recap** (`/summit-2026`). | Live |
 | S27-07 | As details are confirmed (venue, schedule, speakers, tour), they're added to this page; the page then becomes the 2027 recap after the event, as 2026's did. | Approved |
+
+## 5b. Past Events (`EVT`)
+
+| ID | Requirement | Status |
+|---|---|---|
+| EVT-01 | Page at `/past-events` in the site style: page hero "Past Events" with one line of intro. Linked from the header menu and footer on every page (NAV-07). | Live |
+| EVT-02 | One **tile per past event**, newest first, in a centred grid (one column on phones). Each tile: terracotta top with the dates, event name and place; a photo; and a "Photos, talks & audio →" line. **The whole tile is one link** to that event's page. Today: Ur-BAM Summit 2026 → `/summit-2026`. | Live |
+| EVT-03 | A "Coming Up" band below the tiles linking to the next event (today: Summit 2027 → `/summit-2027`). | Live |
+| EVT-04 | When an event ends, its page becomes a recap and a tile for it is added at the top of the grid (see architecture § 8). | Live |
 
 ## 6. Speaker submission (`SPK`)
 
@@ -178,5 +189,7 @@ Source: the "Save the Date — Summit 2027" graphic (2026-12-12), kept at `summi
 | Date | Change | By |
 |---|---|---|
 | 2026-12-12 | First version, written from the live site so future changes can reference IDs. | Stephen (with Claude) |
+| 2026-12-12 | HOME-10 Save the Date hero with photo collage replaces HOME-01 (background video removed); NAV-08 banner now points to registration/updates. | Stephen (with Claude) |
+| 2026-12-12 | Added EVT-01…04 (Past Events page, inspired by the Caleb Summit "Previous Summits" page — idea only). NAV-07: Past Events added to menu; footer links Past Events instead of Summit 2026 Recap. | Stephen (with Claude) |
 | 2026-12-12 | Phase 0 decisions: added S27-01…07 (Summit 2027 page), NAV-07 (one menu; replaces NAV-02), NAV-08 (2027 banner); SPK-04 date removed; NFR-06 audio compression. | Stephen (with Claude) |
 | 2026-12-12 | Reviewed and accepted by the developer. NFR-02: agents merge their own PRs (AGENTS.md § 5a). | Stephen (with Claude) |
