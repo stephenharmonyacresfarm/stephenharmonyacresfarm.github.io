@@ -43,7 +43,7 @@ How the site is built and published. **What** it does is in [`requirements.md`](
 | `summit-2027.html` | Summit 2027 save-the-date page | S27-\* |
 | `summit-2027/` | media for the 2027 page (`save-the-date.png`) | S27-05 |
 | `past-events.html` | Past Events — one tile per past event | EVT-\* |
-| `home/` | four web-sized photos (80–145 KB each) for the Home hero collage, copied from `gallery/` | HOME-10 |
+| `home/` | the Home hero photo (main session, 1920 px, ~195 KB), resized from `gallery/summit-main-room.jpg` | HOME-10 |
 | `speaker-submit.html` | Hidden speaker form (`noindex`) | SPK-\* |
 | `audio/*.mp3` | five summit talks, 64 kbps mono for speech (9–43 MB each) | SUM-05 |
 | `gallery/summit-*.jpg`, `gallery/tour-*.jpg` | summit and Baltimore tour photos | SUM-02, SUM-03 |
