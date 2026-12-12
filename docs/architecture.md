@@ -42,6 +42,7 @@ How the site is built and published. **What** it does is in [`requirements.md`](
 | `summit-2026.html` | Summit 2026 recap | SUM-\* |
 | `summit-2027.html` | Summit 2027 save-the-date page | S27-\* |
 | `summit-2027/` | media for the 2027 page (`save-the-date.png`) | S27-05 |
+| `past-events.html` | Past Events — one tile per past event | EVT-\* |
 | `speaker-submit.html` | Hidden speaker form (`noindex`) | SPK-\* |
 | `audio/*.mp3` | five summit talks, 64 kbps mono for speech (9–43 MB each) | SUM-05 |
 | `gallery/summit-*.jpg`, `gallery/tour-*.jpg` | summit and Baltimore tour photos | SUM-02, SUM-03 |
@@ -62,8 +63,8 @@ There are no shared CSS or JS files: each page carries its own copy of:
 | `:root` colour variables | all 4 | identical today |
 | Google Fonts `<link>` | all 4 | identical |
 | Base styles (body, headings, buttons, grain overlay) | all 4 | mostly identical |
-| Header + menu + ☰ script (`toggleMenu`) | index, about, summit-2026 | menu items differ by page (NAV-02) |
-| Footer | index, about, summit-2026 | summit adds the email |
+| Header + menu + ☰ script (`toggleMenu`) | index, about, summit-2026, summit-2027, past-events | one identical menu (NAV-07) |
+| Footer | index, about, summit-2026, summit-2027, past-events | summit pages and past-events add the email |
 | Scroll fade-in script | index, about | |
 
 **Consequence:** changing the menu, footer, a colour or a font means editing every page that has
@@ -131,3 +132,16 @@ There are no automated tests. Before a PR (see [`AGENTS.md`](../AGENTS.md) § 6)
 2. Click every link, play a video and an audio file, open the slideshow, open the menu on phone width.
 3. Check the browser console shows no 404s or errors.
 4. Compare with ur-bam.com: only the intended part changed.
+
+## 8. Adding a past event (EVT-04)
+
+When an event is over:
+
+1. Turn its page into a recap (as `summit-2026.html` was) — keep the same URL so shared links work.
+2. In `past-events.html`, copy a whole `<a class="event-tile">…</a>` block and paste it **first** in
+   `.events-grid` (newest first). Change the `href`, dates, name, place, photo (a small, already
+   compressed image — about 200–400 KB) and its `alt` text.
+3. Update the "Coming Up" band to the next event, or remove it if none is announced.
+4. Change the highlighted menu button (`.nav-cta`) on **every** page to the next event (chrome lock,
+   [`workstreams.md`](workstreams.md)).
+5. Update `requirements.md` (EVT-02/03 "Today:" lines) and the roadmap; PR, merge, check live.

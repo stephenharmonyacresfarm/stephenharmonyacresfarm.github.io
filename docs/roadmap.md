@@ -23,6 +23,7 @@ branch.
 - [x] **Announcement bar**: save the date for 2027 (NAV-08)
 - [x] **Speaker form**: drop the date from the heading (SPK-04)
 - [x] **Compress the 2026 summit MP3s** for speech, same file names (NFR-06)
+- [x] **Past Events page** with a tile per event; in the header menu and footer (EVT-01…04)
 
 Before March 1, 2027:
 - [ ] Summit 2027 registration ([OQ-07](open-questions.md#oq-07))

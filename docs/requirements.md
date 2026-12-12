@@ -31,6 +31,7 @@ Commits, pull requests and HTML comments reference these IDs (see [`AGENTS.md`](
 | `ABT` | Who We Are page (`/about`) |
 | `SUM` | Summit 2026 recap page (`/summit-2026`) |
 | `S27` | Summit 2027 page (`/summit-2027`) |
+| `EVT` | Past Events page (`/past-events`) |
 | `SPK` | Hidden speaker submission page (`/speaker-submit`) |
 | `FORM` | Newsletter sign-up |
 | `NFR` | Non-functional (hosting, speed, privacy, accessibility) |
@@ -83,7 +84,7 @@ Commits, pull requests and HTML comments reference these IDs (see [`AGENTS.md`](
 | NAV-03 | On phones the menu collapses behind a menu (☰) button; tapping a menu link closes it. | Live |
 | NAV-04 | The home page has an **announcement bar** above the header for the current news. Today: "The 2026 Ur-BAM Summit has wrapped! See the Recap →". | Live |
 | NAV-05 | Every public page ends with the same footer: footer logo, tagline, short description, "Learn More" links (About Ur-BAM, Who We Are, What We Do, Summit 2026), "Connect" (Contact Us), copyright line and "Locally Owned Enterprise for Lasting Neighborhood Renewal". | Live |
-| NAV-07 | **One menu on every page** (Home, About, Summit 2026, Summit 2027): Home · About · Who We Are · What We Do · Contact · and the current summit as the highlighted button (**Summit 2027** → `/summit-2027`). On inner pages, About / What We Do / Contact go to the Home page sections (`/#about`, `/#what-we-do`, `/#contact`). The footer's "Learn More" column also links **Summit 2026 Recap**. | Live |
+| NAV-07 | **One menu on every page** (Home, About, Summit 2026, Summit 2027, Past Events): Home · About · Who We Are · What We Do · Contact · **Past Events** · and the current summit as the highlighted button (**Summit 2027** → `/summit-2027`). On inner pages, About / What We Do / Contact go to the Home page sections (`/#about`, `/#what-we-do`, `/#contact`). The footer's "Learn More" column also links **Summit 2027** and **Past Events**. Labels stay on one line at every width (see design-system Header). | Live |
 | NAV-08 | Announcement bar (NAV-04) text: "Save the date: Ur-BAM Summit 2027 · June 25–26 · Baltimore, MD" with a "Details →" link to `/summit-2027`. | Live |
 | NAV-06 | The speaker submission page shows only the logo (linking Home) — no menu or site footer (it's a stand-alone form page). | Live |
 
@@ -134,6 +135,15 @@ Source: the "Save the Date — Summit 2027" graphic (2026-12-12), kept at `summi
 | S27-06 | A short "Last year" band linking to the **Summit 2026 Recap** (`/summit-2026`). | Live |
 | S27-07 | As details are confirmed (venue, schedule, speakers, tour), they're added to this page; the page then becomes the 2027 recap after the event, as 2026's did. | Approved |
 
+## 5b. Past Events (`EVT`)
+
+| ID | Requirement | Status |
+|---|---|---|
+| EVT-01 | Page at `/past-events` in the site style: page hero "Past Events" with one line of intro. Linked from the header menu and footer on every page (NAV-07). | Live |
+| EVT-02 | One **tile per past event**, newest first, in a centred grid (one column on phones). Each tile: terracotta top with the dates, event name and place; a photo; and a "Photos, talks & audio →" line. **The whole tile is one link** to that event's page. Today: Ur-BAM Summit 2026 → `/summit-2026`. | Live |
+| EVT-03 | A "Coming Up" band below the tiles linking to the next event (today: Summit 2027 → `/summit-2027`). | Live |
+| EVT-04 | When an event ends, its page becomes a recap and a tile for it is added at the top of the grid (see architecture § 8). | Live |
+
 ## 6. Speaker submission (`SPK`)
 
 | ID | Requirement | Status |
@@ -178,5 +188,6 @@ Source: the "Save the Date — Summit 2027" graphic (2026-12-12), kept at `summi
 | Date | Change | By |
 |---|---|---|
 | 2026-12-12 | First version, written from the live site so future changes can reference IDs. | Stephen (with Claude) |
+| 2026-12-12 | Added EVT-01…04 (Past Events page, inspired by the Caleb Summit "Previous Summits" page — idea only). NAV-07: Past Events added to menu; footer links Past Events instead of Summit 2026 Recap. | Stephen (with Claude) |
 | 2026-12-12 | Phase 0 decisions: added S27-01…07 (Summit 2027 page), NAV-07 (one menu; replaces NAV-02), NAV-08 (2027 banner); SPK-04 date removed; NFR-06 audio compression. | Stephen (with Claude) |
 | 2026-12-12 | Reviewed and accepted by the developer. NFR-02: agents merge their own PRs (AGENTS.md § 5a). | Stephen (with Claude) |
