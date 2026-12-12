@@ -18,11 +18,11 @@ branch.
 
 ## Phase 1 — Summit 2027 and approved fixes
 
-- [ ] **Summit 2027 save-the-date page** `/summit-2027` (S27-01…07)
-- [ ] **One menu on every page**, Summit 2027 as the highlighted button; 2026 recap in the footer (NAV-07)
-- [ ] **Announcement bar**: save the date for 2027 (NAV-08)
-- [ ] **Speaker form**: drop the date from the heading (SPK-04)
-- [ ] **Compress the 2026 summit MP3s** for speech, same file names (NFR-06)
+- [x] **Summit 2027 save-the-date page** `/summit-2027` (S27-01…07)
+- [x] **One menu on every page**, Summit 2027 as the highlighted button; 2026 recap in the footer (NAV-07)
+- [x] **Announcement bar**: save the date for 2027 (NAV-08)
+- [x] **Speaker form**: drop the date from the heading (SPK-04)
+- [x] **Compress the 2026 summit MP3s** for speech, same file names (NFR-06)
 
 Before March 1, 2027:
 - [ ] Summit 2027 registration ([OQ-07](open-questions.md#oq-07))
@@ -40,6 +40,9 @@ Grouped by how much they change. **None of them changes the look or layout**, ex
 - [ ] **Remove dead code** in `about.html`: two Cloudflare "email-decode" script tags that 404 (the
       site isn't behind Cloudflare) and an unused copy of the sign-up script. (ABT)
 - [ ] **Remove `hero-bg.jpg`** (472 KB) — nothing uses it since the hero became a video. (HOME)
+- [ ] **Fix `logo-footer.png`**: it is really a WebP image with a `.png` name. Browsers cope, but some
+      tools and previews show it as broken. Re-save as a real PNG (or rename to `.webp` everywhere). (NAV-05)
+- [ ] **Home hero button** still says "Summit 2026 Recap" — switch to "Summit 2027" or keep? *Visible.* (HOME-01)
 - [ ] **Shrink photos**: gallery photos are 1.4–5.6 MB each and `speakers/hector-troyer.png` is
       1.7 MB. Resizing to ~2000 px / ~300–500 KB would make the Summit page load many times faster
       on phones, with no visible difference. (NFR-04)
