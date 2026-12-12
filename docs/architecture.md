@@ -95,9 +95,9 @@ Notes:
 |---|---|---|
 | Single file | 100 MB hard limit (warning at 50 MB) | largest MP3 ≈ 43 MB (after compression, Dec 2026) |
 | Published site | 1 GB recommended maximum | ≈ 170 MB (audio ≈ 130 MB, photos ≈ 35 MB) |
-| Repository | 1 GB recommended | ≈ 280 MB of history |
+| Repository | 1 GB recommended | ≈ 410 MB of history (old full-size MP3s stay in history) |
 
-Every new summit with audio adds roughly 250 MB, so a second or third summit would approach the
+Every new summit with audio adds roughly 130 MB (at 64 kbps mono), so several more summits would approach the
 limit. Options (keep audio here, move it to an outside host, or link to YouTube only) are in
 [OQ-02](open-questions.md#oq-02).
 
