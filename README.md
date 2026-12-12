@@ -28,6 +28,7 @@ summit-2026.html     Summit 2026 recap              → ur-bam.com/summit-2026
 summit-2027.html     Summit 2027 save the date      → ur-bam.com/summit-2027
 summit-2027/         media for the 2027 page
 past-events.html     Past Events (event tiles)      → ur-bam.com/past-events
+home/                web-sized photos for the Home hero collage
 speaker-submit.html  Hidden speaker form (noindex)  → ur-bam.com/speaker-submit
 audio/               summit talk MP3s
 gallery/             summit and city-tour photos
