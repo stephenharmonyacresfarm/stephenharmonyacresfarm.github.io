@@ -87,7 +87,7 @@ Used with `@media (max-width: …)`:
 | **Outline button** (`.btn-outline`) | Summit 2027 | transparent pill, 2 px deep-brown border and text; fills deep brown on hover. Use beside a primary button for the second action |
 | **Details list** (`.detail-list`) | Summit 2027 | label (small uppercase terracotta) + value (Fraunces line + grey note) rows, sand dividers; stacks on phones |
 | **Event tile** (`.event-tile`) | Past Events | whole card is one link: terracotta top (uppercase date, Fraunces name, place), 16:10 photo, bottom line "Photos, talks & audio →"; lifts on hover/focus; grid of 280–340 px columns, centred |
-| **Home hero** (`.hero`) | Home | four-photo collage (`.hero-collage`, 4 columns; 2 × 2 on phones) under a deep-brown gradient overlay; light text: white "Urban – Business as Mission" pill, outlined date pill (`.hero-date`), Fraunces title with the year in gold (`h1.hero-event`), place line (`.hero-place`); buttons: terracotta primary, white secondary, outlined "Watch Video" (HOME-10) |
+| **Home hero** (`.hero`) | Home | one full-width photo (`.hero-photo`, main session) under a deep-brown gradient overlay; light text: white "Urban – Business as Mission" pill, outlined date pill (`.hero-date`), Fraunces title with the year in gold (`h1.hero-event`), place line (`.hero-place`); buttons: terracotta primary, white secondary, outlined "Watch Video" (HOME-10) |
 | **Page hero** (`.page-hero`, `.about-page-hero`) | inner pages | centred heading + short line on a soft band |
 | **Problem / pillar cards** | Home | white cards with heading + sentence; pillars numbered 01/02/03 in gold |
 | **Scripture quote** | About | italic Fraunces with "— Reference" line |

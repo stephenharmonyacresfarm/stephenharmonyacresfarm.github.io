@@ -99,7 +99,7 @@ Commits, pull requests and HTML comments reference these IDs (see [`AGENTS.md`](
 | HOME-05 | **Want to Know More About Us?** band with a **Who We Are** button to `/about`. | Live |
 | HOME-06 | **Invitation** band with a **Join the Community** button (jumps to sign-up). | Live |
 | HOME-07 | **Stay Connected** (`#contact`): email `connect.urbam@gmail.com`, a link to the Ur-BAM Telegram community, and the newsletter sign-up form (FORM-01). | Live |
-| HOME-10 | **Save the Date hero** (in the spirit of the Caleb Summit home page — idea only): a collage of four photos from the 2026 summit and Baltimore tour (summit main room, tour group, workshop, pottery studio; web-sized copies in `home/`) under a deep-brown overlay; centred on it: "Urban – Business as Mission" label, a date pill "Save the Date · Friday & Saturday, June 25–26, 2027", the title **Ur-BAM Summit 2027** ("2027" in gold), "Baltimore, MD · Registration opens March 1", the mission line, and buttons **Summit 2027 Details** (→ `/summit-2027`), **2026 Recap** (→ `/summit-2026`) and **Watch Video** (HOME-02). Four photos side by side on desktop; 2 × 2 on phones. | Live |
+| HOME-10 | **Save the Date hero** (in the spirit of the Caleb Summit home page — idea only): one full-width photo of the 2026 summit main session (`home/hero-summit-main-session.jpg`, 1920 px, ~195 KB) under a deep-brown overlay; centred on it: "Urban – Business as Mission" label, a date pill "Save the Date · Friday & Saturday, June 25–26, 2027", the title **Ur-BAM Summit 2027** ("2027" in gold), "Baltimore, MD · Registration opens March 1", the mission line, and buttons **Summit 2027 Details** (→ `/summit-2027`), **2026 Recap** (→ `/summit-2026`) and **Watch Video** (HOME-02). | Live |
 
 ## 4. Who We Are (`ABT`)
 
@@ -189,7 +189,7 @@ Source: the "Save the Date — Summit 2027" graphic (2026-12-12), kept at `summi
 | Date | Change | By |
 |---|---|---|
 | 2026-12-12 | First version, written from the live site so future changes can reference IDs. | Stephen (with Claude) |
-| 2026-12-12 | HOME-10 Save the Date hero with photo collage replaces HOME-01 (background video removed); NAV-08 banner now points to registration/updates. | Stephen (with Claude) |
+| 2026-12-12 | HOME-10 Save the Date hero (main-session photo; briefly a four-photo collage) replaces HOME-01 (background video removed); NAV-08 banner now points to registration/updates. | Stephen (with Claude) |
 | 2026-12-12 | Added EVT-01…04 (Past Events page, inspired by the Caleb Summit "Previous Summits" page — idea only). NAV-07: Past Events added to menu; footer links Past Events instead of Summit 2026 Recap. | Stephen (with Claude) |
 | 2026-12-12 | Phase 0 decisions: added S27-01…07 (Summit 2027 page), NAV-07 (one menu; replaces NAV-02), NAV-08 (2027 banner); SPK-04 date removed; NFR-06 audio compression. | Stephen (with Claude) |
 | 2026-12-12 | Reviewed and accepted by the developer. NFR-02: agents merge their own PRs (AGENTS.md § 5a). | Stephen (with Claude) |
