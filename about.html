@@ -1342,6 +1342,19 @@
             opacity: 0.6;
         }
 
+        /* NAV-07: six menu items fit on one line between phone and wide desktop */
+        nav a { white-space: nowrap; }
+        @media (max-width: 1400px) {
+            header { padding: 2rem 4rem; }
+            nav { gap: 1.75rem; }
+        }
+        @media (max-width: 1150px) {
+            header { padding: 1.5rem 2rem; }
+            .logo img { height: 120px; }
+            nav { gap: 1.25rem; }
+            nav a { font-size: 1rem; }
+        }
+
         /* Responsive */
         @media (max-width: 1024px) {
             .hero-content {
@@ -1585,12 +1598,14 @@
             <span></span>
             <span></span>
         </button>
+        <!-- NAV-07: one menu on every page -->
         <nav id="main-nav">
             <a href="/">Home</a>
-            <a href="/#about">About Ur-BAM</a>
+            <a href="/#about">About</a>
             <a href="about">Who We Are</a>
+            <a href="/#what-we-do">What We Do</a>
             <a href="/#contact">Contact</a>
-            <a href="summit-2026" class="nav-cta">Summit 2026</a>
+            <a href="summit-2027" class="nav-cta">Summit 2027</a>
         </nav>
     </header>
 
@@ -1695,7 +1710,9 @@
                 <a href="/#about">About Ur-BAM</a>
                 <a href="about">Who We Are</a>
                 <a href="/#what-we-do">What We Do</a>
-                <a href="summit-2026">Summit 2026</a>
+                <!-- NAV-07 -->
+                <a href="summit-2027">Summit 2027</a>
+                <a href="summit-2026">Summit 2026 Recap</a>
             </div>
             <div class="footer-links">
                 <h4>Connect</h4>

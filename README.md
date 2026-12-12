@@ -25,6 +25,8 @@ branch. Documentation added December 2026 so changes can be made safely and cons
 index.html           Home page                      → ur-bam.com/
 about.html           Who We Are                     → ur-bam.com/about
 summit-2026.html     Summit 2026 recap              → ur-bam.com/summit-2026
+summit-2027.html     Summit 2027 save the date      → ur-bam.com/summit-2027
+summit-2027/         media for the 2027 page
 speaker-submit.html  Hidden speaker form (noindex)  → ur-bam.com/speaker-submit
 audio/               summit talk MP3s
 gallery/             summit and city-tour photos

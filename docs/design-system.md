@@ -32,10 +32,10 @@ identical today — keep them that way.
 | `--cream` | `#FAF5F3` | page background |
 | `--warm-white` | `#FFFAF8` | cards, light buttons, text on dark/terracotta |
 | `--sand` | `#EBDDD8` | alternating section bands, borders |
-| `--terracotta` | `#C94038` | primary buttons, accents, "Summit 2026" menu button |
+| `--terracotta` | `#C94038` | Home/About primary buttons, accents, announcement bar, summit page heroes |
 | `--terracotta-dark` | `#A8322B` | hover/pressed state of terracotta |
 | `--gold` | `#C97B62` | secondary accent (numbers, small highlights) |
-| `--forest` | `#4A2D2D` | deep brown — dark bands, footer |
+| `--forest` | `#4A2D2D` | deep brown — footer, highlighted menu button, summit-page buttons |
 | `--forest-light` | `#5E3D3D` | hover on deep brown |
 | `--charcoal` | `#2C2626` | body text, headings |
 | `--warm-gray` | `#6B5A5A` | secondary text |
@@ -80,10 +80,12 @@ Used with `@media (max-width: …)`:
 | Component | Where | Notes |
 |---|---|---|
 | **Announcement bar** | top of Home | one line on terracotta, white text, underlined link |
-| **Header** | Home, About, Summit (Speaker page: logo only) | logo left (links Home), menu right; last item is a terracotta pill button (`.nav-cta`) |
+| **Header** | all pages except Speaker (logo only) | logo left (links Home), menu right; the last item — the current summit — is a deep-brown pill button (`.nav-cta`). Menu labels never wrap (`white-space: nowrap`); between 900 and 1280 px the header padding and menu gap shrink so six items fit (NAV-07) |
 | **Mobile menu** | Home, About, Summit | ☰ button (`.mobile-menu-btn`) toggles `#main-nav.active`; animates to ✕ |
-| **Primary button** (`.btn-primary`) | everywhere | terracotta pill, warm-white text, 600 weight, `1rem 2rem` padding |
-| **Secondary button** (`.btn-secondary`) | everywhere | warm-white pill, charcoal text |
+| **Primary button** (`.btn-primary`) | everywhere | pill, warm-white text, 600 weight, `1rem 2rem` padding. **Terracotta** on Home/About; **deep brown** on summit pages (the hero there is already terracotta) |
+| **Secondary button** (`.btn-secondary`) | Home, About | warm-white pill, charcoal text |
+| **Outline button** (`.btn-outline`) | Summit 2027 | transparent pill, 2 px deep-brown border and text; fills deep brown on hover. Use beside a primary button for the second action |
+| **Details list** (`.detail-list`) | Summit 2027 | label (small uppercase terracotta) + value (Fraunces line + grey note) rows, sand dividers; stacks on phones |
 | **Page hero** (`.page-hero`, `.about-page-hero`) | inner pages | centred heading + short line on a soft band |
 | **Problem / pillar cards** | Home | white cards with heading + sentence; pillars numbered 01/02/03 in gold |
 | **Scripture quote** | About | italic Fraunces with "— Reference" line |
