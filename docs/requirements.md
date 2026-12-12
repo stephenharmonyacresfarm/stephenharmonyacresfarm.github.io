@@ -30,6 +30,7 @@ Commits, pull requests and HTML comments reference these IDs (see [`AGENTS.md`](
 | `HOME` | Home page (`/`) |
 | `ABT` | Who We Are page (`/about`) |
 | `SUM` | Summit 2026 recap page (`/summit-2026`) |
+| `S27` | Summit 2027 page (`/summit-2027`) |
 | `SPK` | Hidden speaker submission page (`/speaker-submit`) |
 | `FORM` | Newsletter sign-up |
 | `NFR` | Non-functional (hosting, speed, privacy, accessibility) |
@@ -78,10 +79,12 @@ Commits, pull requests and HTML comments reference these IDs (see [`AGENTS.md`](
 | ID | Requirement | Status |
 |---|---|---|
 | NAV-01 | Every public page has a header at the top with the Ur-BAM logo (links Home) and the main menu. | Live |
-| NAV-02 | Menu items. **Home page:** About · Who We Are · What We Do · Contact · **Summit 2026** (highlighted button). **About and Summit pages:** Home · About Ur-BAM · Who We Are · Contact · **Summit 2026**. | Live — gap: the two menus differ (no "What We Do" off the home page; no "Home" on the home page). See [OQ-04](open-questions.md#oq-04). |
+| ~~NAV-02~~ | ~~Different menus on Home vs. inner pages.~~ Replaced 2026-12-12 by NAV-07 (OQ-04). Original text: Menu items. **Home page:** About · Who We Are · What We Do · Contact · **Summit 2026** (highlighted button). **About and Summit pages:** Home · About Ur-BAM · Who We Are · Contact · **Summit 2026**. | Live — gap: the two menus differ (no "What We Do" off the home page; no "Home" on the home page). See [OQ-04](open-questions.md#oq-04). |
 | NAV-03 | On phones the menu collapses behind a menu (☰) button; tapping a menu link closes it. | Live |
 | NAV-04 | The home page has an **announcement bar** above the header for the current news. Today: "The 2026 Ur-BAM Summit has wrapped! See the Recap →". | Live |
 | NAV-05 | Every public page ends with the same footer: footer logo, tagline, short description, "Learn More" links (About Ur-BAM, Who We Are, What We Do, Summit 2026), "Connect" (Contact Us), copyright line and "Locally Owned Enterprise for Lasting Neighborhood Renewal". | Live |
+| NAV-07 | **One menu on every page** (Home, About, Summit 2026, Summit 2027): Home · About · Who We Are · What We Do · Contact · and the current summit as the highlighted button (**Summit 2027** → `/summit-2027`). On inner pages, About / What We Do / Contact go to the Home page sections (`/#about`, `/#what-we-do`, `/#contact`). The footer's "Learn More" column also links **Summit 2026 Recap**. | Live |
+| NAV-08 | Announcement bar (NAV-04) text: "Save the date: Ur-BAM Summit 2027 · June 25–26 · Baltimore, MD" with a "Details →" link to `/summit-2027`. | Live |
 | NAV-06 | The speaker submission page shows only the logo (linking Home) — no menu or site footer (it's a stand-alone form page). | Live |
 
 ## 3. Home page (`HOME`)
@@ -117,6 +120,20 @@ Commits, pull requests and HTML comments reference these IDs (see [`AGENTS.md`](
 | SUM-06 | **Download Summit Brochure** button for `UrBAM_Summit_Brochure.pdf`. | Live |
 | SUM-07 | The summit page footer also shows the contact email. | Live |
 
+## 5a. Summit 2027 (`S27`)
+
+Source: the "Save the Date — Summit 2027" graphic (2026-12-12), kept at `summit-2027/save-the-date.png`.
+
+| ID | Requirement | Status |
+|---|---|---|
+| S27-01 | Page at `/summit-2027` in the site's usual style (header, page hero, footer — design-system components only). Browser title "Summit 2027 \| Ur-BAM". | Live |
+| S27-02 | Hero: "Save the Date" label, **Ur-BAM Summit 2027**, **June 25 – 26, 2027 · Friday & Saturday**, **Baltimore, MD**, "Venue to be announced". | Live |
+| S27-03 | **Registration opens March 1, 2027** shown clearly. No registration form until it opens ([OQ-07](open-questions.md#oq-07)). | Live |
+| S27-04 | "Details to follow" note with a **Get updates** button to the Home page sign-up (`/#contact`) and the contact email. | Live |
+| S27-05 | The save-the-date graphic shown on the page, with a **Download the Save the Date** button so people can share it. | Live |
+| S27-06 | A short "Last year" band linking to the **Summit 2026 Recap** (`/summit-2026`). | Live |
+| S27-07 | As details are confirmed (venue, schedule, speakers, tour), they're added to this page; the page then becomes the 2027 recap after the event, as 2026's did. | Approved |
+
 ## 6. Speaker submission (`SPK`)
 
 | ID | Requirement | Status |
@@ -124,7 +141,7 @@ Commits, pull requests and HTML comments reference these IDs (see [`AGENTS.md`](
 | SPK-01 | A **hidden** page at `/speaker-submit` for invited summit speakers: not linked from the site and marked `noindex, nofollow` so search engines don't list it. The link is shared privately. | Live |
 | SPK-02 | Fields: First name\*, Last name\*, Email\*, Phone\*, Headshot photo\* (JPG/PNG, max 5 MB, with preview), Short bio\*, Suggested talk title, "What will you be sharing about?"\*. (\* = required) | Live |
 | SPK-03 | On submit, the form sends everything (photo included) to the Ur-BAM speaker Google Apps Script, shows a progress bar, then a thank-you message — or an error message with the contact email. | Live |
-| SPK-04 | The page header shows the event it's for ("Ur-BAM Summit 2026 \| June 26th"). Update it before reusing the page for a new event. | Live |
+| SPK-04 | The page header reads "Ur-BAM Summit — Speaker Submission" with no date, so the page can be reused for each summit (was "Ur-BAM Summit 2026 \| June 26th"; changed per OQ-05). | Live |
 
 ## 7. Newsletter sign-up (`FORM`)
 
@@ -143,7 +160,7 @@ Commits, pull requests and HTML comments reference these IDs (see [`AGENTS.md`](
 | NFR-03 | **Privacy**: no advertising, analytics or tracking scripts. Known outside requests: Google Fonts, YouTube (videos and thumbnails), Google Apps Script (forms only, on submit). | Live |
 | NFR-04 | **Speed**: pages should load quickly on a phone over 4G. | Live — gap: several gallery photos are 2–5.5 MB each; see roadmap. |
 | NFR-05 | **Accessibility**: images have alt text; readable contrast; works by keyboard; text readable when the phone's text size is increased. | Live — not yet audited. |
-| NFR-06 | **Size limits**: no file over 100 MB (GitHub limit); whole site well under 1 GB (GitHub Pages limit). Today: ~290 MB, of which ~250 MB is summit audio. | Live |
+| NFR-06 | **Size limits**: no file over 100 MB (GitHub limit); whole site well under 1 GB (GitHub Pages limit). Today: ~290 MB, of which ~250 MB is summit audio. Summit MP3s are encoded for speech (mono, ~64 kbps) with unchanged file names (OQ-02). | Live |
 | NFR-07 | **Public repository**: nothing private or secret is committed (see [`AGENTS.md`](../AGENTS.md) § 3). | Live |
 | NFR-08 | **Docs not published**: the project documentation is kept in the repository but excluded from ur-bam.com ([ADR 0002](decisions/0002-docs-in-repo-not-on-site.md)). | Live |
 
@@ -161,4 +178,5 @@ Commits, pull requests and HTML comments reference these IDs (see [`AGENTS.md`](
 | Date | Change | By |
 |---|---|---|
 | 2026-12-12 | First version, written from the live site so future changes can reference IDs. | Stephen (with Claude) |
+| 2026-12-12 | Phase 0 decisions: added S27-01…07 (Summit 2027 page), NAV-07 (one menu; replaces NAV-02), NAV-08 (2027 banner); SPK-04 date removed; NFR-06 audio compression. | Stephen (with Claude) |
 | 2026-12-12 | Reviewed and accepted by the developer. NFR-02: agents merge their own PRs (AGENTS.md § 5a). | Stephen (with Claude) |
