@@ -40,6 +40,8 @@ How the site is built and published. **What** it does is in [`requirements.md`](
 | `index.html` | Home | HOME-\*, NAV-04, FORM-\* |
 | `about.html` | Who We Are | ABT-\* |
 | `summit-2026.html` | Summit 2026 recap | SUM-\* |
+| `summit-2027.html` | Summit 2027 save-the-date page | S27-\* |
+| `summit-2027/` | media for the 2027 page (`save-the-date.png`) | S27-05 |
 | `speaker-submit.html` | Hidden speaker form (`noindex`) | SPK-\* |
 | `audio/*.mp3` | five summit talks (17–81 MB each) | SUM-05 |
 | `gallery/summit-*.jpg`, `gallery/tour-*.jpg` | summit and Baltimore tour photos | SUM-02, SUM-03 |
