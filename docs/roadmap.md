@@ -1,24 +1,32 @@
 # Roadmap
 
 Check items off as PRs merge. Items under **Candidates** are suggestions found while documenting
-the site on 2026-12-12 — **none are approved yet**. When the developer approves one, move it to
+the site on 2026-12-12 — **not approved yet**. When the developer approves one, move it to
 "Approved", add or update its requirement in [`requirements.md`](requirements.md), and give it a
 branch.
 
-## Phase 0 — Foundation (now)
+## Phase 0 — Foundation (done 2026-12-12)
 
 - [x] Document the live site: requirements with IDs, architecture, design system, rules for agents
 - [x] Keep the docs off ur-bam.com (`_config.yml`, [ADR 0002](decisions/0002-docs-in-repo-not-on-site.md))
-- [x] Developer reviews `requirements.md` (done 2026-12-12)
-- [ ] Answer the open questions in [`open-questions.md`](open-questions.md)
+- [x] Developer reviews `requirements.md`
+- [x] Answer the open questions — OQ-01, 02, 04, 05 resolved; OQ-03, 06 still open; OQ-07, 08 added for 2027
 - [x] Agents commit, push, open and merge their own PRs ([`AGENTS.md`](../AGENTS.md) § 5a)
-- [ ] Turn on branch protection for `main`: require a pull request (no required reviewers, so
-      agents can still merge their own PRs) and block force-pushes
-- [ ] Decide which candidates below to approve
+- [x] Branch protection on `main`: pull request required (no required reviewers, so agents can
+      merge their own PRs), applies to admins too, force-pushes and branch deletion blocked
+- [x] Decide which candidates to approve — menu and audio approved; the rest wait (below)
 
-## Approved
+## Phase 1 — Summit 2027 and approved fixes
 
-*(nothing yet)*
+- [ ] **Summit 2027 save-the-date page** `/summit-2027` (S27-01…07)
+- [ ] **One menu on every page**, Summit 2027 as the highlighted button; 2026 recap in the footer (NAV-07)
+- [ ] **Announcement bar**: save the date for 2027 (NAV-08)
+- [ ] **Speaker form**: drop the date from the heading (SPK-04)
+- [ ] **Compress the 2026 summit MP3s** for speech, same file names (NFR-06)
+
+Before March 1, 2027:
+- [ ] Summit 2027 registration ([OQ-07](open-questions.md#oq-07))
+- [ ] Venue, schedule and speakers as they're confirmed ([OQ-08](open-questions.md#oq-08))
 
 ## Candidates — not approved
 
@@ -28,7 +36,7 @@ Grouped by how much they change. **None of them changes the look or layout**, ex
 
 - [ ] **Link previews**: add a page description and share-preview tags (Open Graph) to each page so
       links sent by text, email or WhatsApp show a title, summary and image. Today none of the pages
-      has a description. (GEN)
+      has a description. Especially useful for sharing `/summit-2027`. (GEN)
 - [ ] **Remove dead code** in `about.html`: two Cloudflare "email-decode" script tags that 404 (the
       site isn't behind Cloudflare) and an unused copy of the sign-up script. (ABT)
 - [ ] **Remove `hero-bg.jpg`** (472 KB) — nothing uses it since the hero became a video. (HOME)
@@ -42,15 +50,13 @@ Grouped by how much they change. **None of them changes the look or layout**, ex
 
 ### Consistency (small visible change)
 
-- [ ] **Same menu on every page** (NAV-02 gap) — see [OQ-04](open-questions.md#oq-04). *Visible.*
 - [ ] **Footer year** updates automatically instead of a fixed "© 2026". *Visible in January.*
 
 ### Bigger (needs an ADR first)
 
 - [ ] **Shared stylesheet and header/footer**: move the copied colours, base styles, menu and footer
       into one `site.css` (and optionally one small script) so a menu or colour change is one edit
-      instead of four. Same look; different structure. Needs ADR.
-- [ ] **Audio hosting plan** before the next summit ([OQ-02](open-questions.md#oq-02)).
+      instead of five. Same look; different structure. Needs ADR.
+- [ ] **Audio hosting** outside GitHub before adding another summit's audio ([OQ-02](open-questions.md#oq-02)).
 - [ ] **Form reliability**: have the Apps Scripts reply properly so the page can show a real error
       when a sign-up fails (FORM-03 gap), and add basic spam protection ([OQ-03](open-questions.md#oq-03)).
-- [ ] **Summit 2027** page and announcement bar, when there's a date ([OQ-01](open-questions.md#oq-01)).
